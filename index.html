@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的专属网页</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* 顶部固定图片（永远盖住下层）*/
+        .top-fixed-image {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 50vh; /* 占屏幕 93% 高度，你可以改 */
+            z-index: 999; /* 最高层级，永远盖住下层 */
+            background-image: url('https://p0.ssl.qhimgs1.com/sdr/400__/t0467db253ff65e6e0e.jpg'); /* 你可以换成自己的图片链接 */
+            background-size: cover;
+            background-position: center;
+            box-shadow: 0 5px 30px rgba(0,0,0,0.3);
+        } 
+
+        /* 下层嵌套网页容器 */
+        .iframe-container {
+            margin-top: 100vh; /* 让嵌套页面只露出一截 */
+            width: 100%;
+            height: 100vh; /* 拉长方便滚动 */
+        }
+
+        /* 嵌套的外部网页 */
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 顶部固定图片 -->
+    <div class="top-fixed-image"></div>
+
+    <!-- 下半部分嵌套外部网址 -->
+    <div class="iframe-container">
+        <iframe src="https://mobile.yangkeduo.com/friend_pay.html?_wv=41729&_wvx=10&fp_id=iqoJ-YR_fheu4bXs0LjOYfRWz373V0AzUCgcocV4Qb4&refer_share_id=4r3i35fb05hcwxg2rwgfb560w7563iqj&refer_share_uin=MMADYRZBSBP57LH43XQD5HS7GE_GEXDA&refer_share_channel=message"></iframe> <!-- 这里换成你想嵌套的网址 -->
+    </div>
+
+</body>
+</html>
